@@ -1,1 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172554;
+    line-height: 1.7;
+}
+
+header {
+    background: #0b1f3a;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul a:hover {
+    color: #93c5fd;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #0b1f3a, #173f6b);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.hero h2 {
+    color: #bfdbfe;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #0b1f3a;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #bfdbfe;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #0b1f3a;
+}
+
+#about, #projects, #certifications {
+    background: white;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill-list span {
+    background: #dbeafe;
+    color: #0b1f3a;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.project-card {
+    background: #f5f7fb;
+    padding: 25px;
+    border-left: 5px solid #173f6b;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+#education {
+    background: #eaf1fa;
+}
+
+#contact {
+    background: #0b1f3a;
+    color: white;
+    text-align: center;
+}
+
+#contact h2 {
+    color: white;
+}
+
+footer {
+    background: #07162a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
