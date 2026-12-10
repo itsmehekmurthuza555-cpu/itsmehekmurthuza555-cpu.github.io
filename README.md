@@ -1,2 +1,2 @@
-# itsmehekmurthuza555-cpu.github.io
+# portfolio-cpu.github.io
 my personal developer portfolio
